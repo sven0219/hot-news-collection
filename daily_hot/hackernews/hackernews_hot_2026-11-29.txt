@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-11-29
+==================================================
+
+1. Attention Kmart shoppers – music played over the store PA
+   Points: 51
+   Comments: 13
+   URL: https://www.attentionshoppers.net/
+
+2. PocketBase has moved off GitHub
+   Points: 246
+   Comments: 100
+   URL: https://github.com/pocketbase/pocketbase/issues/7872
+
+3. Audible removes download option for purchased audiobooks
+   Points: 1211
+   Comments: 460
+   URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
+
+4. Show HN: I made a tiny live replica of SFO
+   Points: 356
+   Comments: 113
+   URL: https://tinysfo.com/
+
+5. Optimizing Rustc's next trait solver
+   Points: 26
+   Comments: 0
+   URL: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+
+6. The importance of understanding what the fuck is going on
+   Points: 202
+   Comments: 129
+   URL: https://blog.jsbarretto.com/post/understanding
+
+7. Gmail "Send as" ends January 2027
+   Points: 328
+   Comments: 197
+   URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+
+8. Does Task Framing Change How Claude Code Works? A Preliminary Study
+   Points: 944
+   Comments: 365
+   URL: https://xinyadu.github.io/blog/claude-code-sabotage.html
+
+9. Computer Disease (2020)
+   Points: 220
+   Comments: 82
+   URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/
+
+10. Lua as a Query Language
+   Points: 46
+   Comments: 13
+   URL: https://remy.wang/blog/lua-ql.html
+
+11. Silently degrading the model's capabilities is sabotage
+   Points: 719
+   Comments: 293
+   URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+
+12. Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan
+   Points: 15
+   Comments: 0
+   URL: https://adamgreenough.net/blog/wordpress-php-versions/
+
+13. Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19
+   Points: 52
+   Comments: 10
+   URL: https://github.com/Zabaca/peat
+
+14. M 5.0 earthquake - 5 km SW of Manhattan Beach, CA
+   Points: 172
+   Comments: 102
+   URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
+
+15. Conductive Dyes Could Turn Hair into EEG Electrodes
+   Points: 32
+   Comments: 3
+   URL: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography
+
+16. Doug Lea's Malloc
+   Points: 13
+   Comments: 1
+   URL: https://gee.cs.oswego.edu/dl/html/malloc.html
+
+17. Show HN: Archive95, an independent archive of the early web
+   Points: 76
+   Comments: 11
+   URL: https://archive95.net/
+
+18. Tilapia are multi-jawed monsters
+   Points: 65
+   Comments: 13
+   URL: https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/
+
+19. Cryptography Incident Review Group
+   Points: 19
+   Comments: 3
+   URL: https://cirg.org/
+
+20. GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+   Points: 287
+   Comments: 90
+   URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/
+
