@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-11-30
+==================================================
+
+1. Sudoku's Hidden Rule
+   Points: 31
+   Comments: 8
+   URL: https://cyrusjavan.com/posts/solving-with-uniqueness/
+
+2. Claude and I found a dwarf planet candidate
+   Points: 227
+   Comments: 101
+   URL: https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+
+3. Post-Quantum Encryption Adoption
+   Points: 162
+   Comments: 68
+   URL: https://radar.cloudflare.com/post-quantum
+
+4. Anthropic has made a major breakthrough in theoretical cryptanalysis
+   Points: 330
+   Comments: 284
+   URL: https://twitter.com/AndrewCurran_/status/2127127873802911864
+
+5. If you want failover to work well, use it often
+   Points: 339
+   Comments: 85
+   URL: https://bencane.com/posts/2026-11-25-failover-often/
+
+6. Cyanobacterium can adapt to simulated Martian conditions
+   Points: 66
+   Comments: 18
+   URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/
+
+7. Self-hosted software development factory
+   Points: 81
+   Comments: 38
+   URL: https://kudmitry.com/articles/self-hosted-software-development-factory/
+
+8. Researchers make AI text generation up to 7.5x faster without changing output
+   Points: 59
+   Comments: 10
+   URL: https://arxiv.org/abs/2611.33896
+
+9. How to Brew Solar Powered Coffee
+   Points: 35
+   Comments: 20
+   URL: https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/
+
+10. Banned from Google?
+   Points: 386
+   Comments: 178
+   URL: https://bannedfromgoogle.com/
+
+11. TrojanMaxxing: One-shotting VLM backdoors with weight-space programming
+   Points: 210
+   Comments: 70
+   URL: https://arxiv.org/abs/2611.27425
+
+12. Nearly 2B credentials exposed in a publicly accessible database
+   Points: 214
+   Comments: 102
+   URL: https://www.expressvpn.com/research/2billion-credentials-exposed
+
+13. Lessons from Charlie Munger's Harvard School Commencement Speech
+   Points: 32
+   Comments: 4
+   URL: https://www.umr.io/blog/charlie-munger-harvard-speech
+
+14. So, I rewrote my game in C3
+   Points: 82
+   Comments: 14
+   URL: https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/
+
+15. Mass Destruction of Weapons
+   Points: 47
+   Comments: 22
+   URL: https://computer.rip/2026-11-22-mass-destruction-of-weapons.html
+
+16. Ozempic indirectly boosts fertility, causing surprise pregnancies
+   Points: 54
+   Comments: 19
+   URL: https://health.clevelandclinic.org/ozempic-babies
+
+17. New York Ban AI Chatbot Toys for 5 Years
+   Points: 55
+   Comments: 11
+   URL: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot
+
+18. Why I can't sell you a €1 email inbox
+   Points: 724
+   Comments: 329
+   URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+
+19. Microplastics in household dust
+   Points: 165
+   Comments: 173
+   URL: https://idw-online.de/en/news881452
+
+20. Underrated reasons to be thankful VI
+   Points: 158
+   Comments: 50
+   URL: https://dynomight.net/thanks-6/
+
