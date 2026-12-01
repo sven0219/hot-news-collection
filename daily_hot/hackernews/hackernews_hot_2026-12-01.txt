@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-01
+==================================================
+
+1. Squashfs: Fix a lot of AI issues and AI style issues
+   Points: 27
+   Comments: 7
+   URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
+
+2. Bob's Company
+   Points: 220
+   Comments: 127
+   URL: https://lucumr.pocoo.org/2026/11/28/bob/
+
+3. Baggins End
+   Points: 15
+   Comments: 5
+   URL: https://www.bagginsend.net/
+
+4. Show HN: A GUI for polishing the text your coding agent writes
+   Points: 26
+   Comments: 8
+   URL: https://draftmux.raine.dev/
+
+5. Initial Assessment of Anthropic's Findings on Lattice Cryptography
+   Points: 707
+   Comments: 355
+   URL: https://cirg.org/statements/1/
+
+6. Best Buy Putting 4K UHD Discs Back on Store Shelves
+   Points: 494
+   Comments: 347
+   URL: https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/
+
+7. Cloudflare Clairic System One Extraction Models Are Now Open-Weight
+   Points: 206
+   Comments: 44
+   URL: https://blog.cloudflare.com/open-clairic/
+
+8. Hetzner Inference API
+   Points: 270
+   Comments: 95
+   URL: https://www.hetzner.com/ai/inference-api/
+
+9. Red heads are linked to a mutation that makes them resistant to anesthesia (2024)
+   Points: 212
+   Comments: 120
+   URL: https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia
+
+10. CrowdGPT – A Collaboratively Trained AI
+   Points: 504
+   Comments: 193
+   URL: https://www.crowdgpt.net/
+
+11. Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]
+   Points: 283
+   Comments: 146
+   URL: https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
+
+12. The Exponential Rise of Agent Instruction Files
+   Points: 23
+   Comments: 12
+   URL: https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html
+
+13. Goals don't work. Rely on your values
+   Points: 36
+   Comments: 5
+   URL: https://adam.ci/train/goals-do-not-work/
+
+14. Chez Scheme from a Clojurian Perspective
+   Points: 30
+   Comments: 27
+   URL: https://get-aksh.com/blog/chez-from-a-clojurian-perspective
+
+15. Advent of Puzzles – An advent calendar with 25 logic puzzles
+   Points: 277
+   Comments: 65
+   URL: https://adventofpuzzles.io/
+
+16. Usb2shell: Root on Linux from a USB Plug-In
+   Points: 304
+   Comments: 128
+   URL: https://usb2shell.com/
+
+17. Adhesive coatings in naval archaeology: Materials from Roman Republican wreck
+   Points: 3
+   Comments: 0
+   URL: https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.1758862/full
+
+18. Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second
+   Points: 206
+   Comments: 83
+   URL: https://bel.belfortlabs.com/
+
+19. Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing
+   Points: 131
+   Comments: 20
+   URL: https://github.com/Th0rgal/satmux
+
+20. Post-quantum cryptography is still safe
+   Points: 156
+   Comments: 28
+   URL: https://blog.cloudflare.com/pq-is-still-safe/
+
