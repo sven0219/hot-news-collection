@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-02
+==================================================
+
+1. NSA advises immediate transition to post-quantum cryptography
+   Points: 811
+   Comments: 525
+   URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+
+2. The end of freelance web development
+   Points: 59
+   Comments: 28
+   URL: https://marcarea.com/weblog/2026/11/04/ai-and-me
+
+3. Subminute CI
+   Points: 67
+   Comments: 19
+   URL: https://engineering.moab.com/posts/subminute-ci/
+
+4. Ask HN: Who is hiring? (December 2026)
+   Points: 75
+   Comments: 158
+   URL: https://news.ycombinator.com/item?id=50716606
+
+5. Amber Eye: a Slay the Spire engine approaching top-level play
+   Points: 19
+   Comments: 0
+   URL: https://8e9f.github.io/amber_eye/
+
+6. CellGemma – Model built to help accelerate discovery of new cancer therapies
+   Points: 513
+   Comments: 107
+   URL: https://deepmind.google/models/gemma/cellgemma/
+
+7. Finding faster quantum algorithms with agents and formal verification
+   Points: 52
+   Comments: 9
+   URL: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
+
+8. Nvidia Partners with SpaceX to Launch Datacenters into Space
+   Points: 64
+   Comments: 170
+   URL: https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+
+9. Kagi Us-East4 Outage
+   Points: 36
+   Comments: 2
+   URL: https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95
+
+10. Don't Trust People Who Talk Like This
+   Points: 706
+   Comments: 336
+   URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this
+
+11. Ask HN: Who wants to be hired? (December 2026)
+   Points: 27
+   Comments: 360
+   URL: https://news.ycombinator.com/item?id=50716605
+
+12. Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC
+   Points: 41
+   Comments: 3
+   URL: https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/
+
+13. Friends don't let friends build search on object stores
+   Points: 13
+   Comments: 2
+   URL: https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds
+
+14. Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning
+   Points: 65
+   Comments: 59
+   URL: https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8
+
+15. John V. Blankenbaker, the maker of the Kenbak-1 computer, has died
+   Points: 10
+   Comments: 0
+   URL: https://www.kenbak.com/johnblankenbaker
+
+16. Fortnite is now available on Linux through Proton
+   Points: 39
+   Comments: 10
+   URL: https://twitter.com/FortniteStatus/status/2128130519758234032
+
+17. Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat
+   Points: 8
+   Comments: 0
+   URL: https://pryzmera.com/
+
+18. AI 'prepping' for the medium term
+   Points: 111
+   Comments: 131
+   URL: https://anil.recoil.org/notes/ai-prepping
+
+19. Gemini 4 Live and Gemini 4 Live Translate
+   Points: 61
+   Comments: 6
+   URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+
+20. Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor
+   Points: 1
+   Comments: 0
+   URL: https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244
+
