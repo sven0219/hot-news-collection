@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-03
+==================================================
+
+1. Prelude 9B open European model
+   Points: 655
+   Comments: 161
+   URL: https://openeurollm.eu/blog/prelude-announcement
+
+2. NixOS 26.11
+   Points: 257
+   Comments: 102
+   URL: https://nixos.org/blog/announcements/2026/nixos-2611/
+
+3. Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+   Points: 74
+   Comments: 18
+   URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+
+4. How Far Behind Are Open-Weight Models?
+   Points: 433
+   Comments: 352
+   URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+
+5. Rex is now available to everyone
+   Points: 521
+   Comments: 199
+   URL: https://www.superlogical.com/updates/rex-available-to-everyone
+
+6. Post-quantum key exchange in Tailscale v1.106
+   Points: 226
+   Comments: 36
+   URL: https://tailscale.com/blog/pqc-key-exchange
+
+7. Laravel for COBOL
+   Points: 338
+   Comments: 110
+   URL: https://github.com/pihedy/laravel-cobol
+
+8. Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)
+   Points: 90
+   Comments: 22
+   URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901
+
+9. Cloudflare will be fully post-quantum in 2027
+   Points: 704
+   Comments: 391
+   URL: https://blog.cloudflare.com/project-quantum-leap/
+
+10. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model
+   Points: 366
+   Comments: 127
+   URL: https://github.com/MiniMax-AI/MiniMax-M4
+
+11. macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous
+   Points: 41
+   Comments: 19
+   URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+
+12. Man Hooks Up His 1994 Jeep Cherokee to ChatGPT
+   Points: 115
+   Comments: 74
+   URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding
+
+13. Fingerprinting Chess Players by Their Move Timings
+   Points: 45
+   Comments: 17
+   URL: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings
+
+14. Redmond WA Police secretly implemented AI mass surveillance
+   Points: 144
+   Comments: 103
+   URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
+
+15. Flux 3.1 Image
+   Points: 70
+   Comments: 16
+   URL: https://bfl.ai/blog/flux-3-1
+
+16. Steller's sea cow: First historical extinction of a marine mammal at human hands
+   Points: 133
+   Comments: 42
+   URL: https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html
+
+17. Launching S3 Wormhole
+   Points: 132
+   Comments: 36
+   URL: https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html
+
+18. Has Substack Stalled?
+   Points: 34
+   Comments: 32
+   URL: https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html
+
+19. Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF
+   Points: 169
+   Comments: 54
+   URL: https://playground.archlang.uk/
+
+20. All software sucks (2007)
+   Points: 166
+   Comments: 197
+   URL: https://harmful.cat-v.org/software/
+
