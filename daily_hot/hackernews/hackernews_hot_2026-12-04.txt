@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-04
+==================================================
+
+1. How I almost found the eMudhra d=4 Private Key
+   Points: 115
+   Comments: 24
+   URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
+
+2. An OS with no threads: The Actor Model
+   Points: 67
+   Comments: 15
+   URL: https://www.timdbg.com/posts/dbgos-actor-model/
+
+3. Keeping HTTPS Connections Safe in Chrome
+   Points: 291
+   Comments: 157
+   URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+
+4. Avoiding embarrassment is getting expensive
+   Points: 115
+   Comments: 62
+   URL: https://tornikeo.com/avoiding-embarrassment/
+
+5. I quit big tech to build with AI
+   Points: 641
+   Comments: 312
+   URL: https://drawsolve.com/blog/building-with-ai
+
+6. How far behind are open-weight models?
+   Points: 686
+   Comments: 550
+   URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+
+7. Intellectual Debt After Generative AI
+   Points: 200
+   Comments: 175
+   URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/
+
+8. Rex is now available to everyone
+   Points: 906
+   Comments: 303
+   URL: https://www.superlogical.com/updates/rex-available-to-everyone
+
+9. Memtest86+ v9.10 adds NUMA support for multi-socket servers
+   Points: 103
+   Comments: 3
+   URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10
+
+10. Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090
+   Points: 348
+   Comments: 80
+   URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+
+11. Cloudflare will be fully post-quantum in 2027
+   Points: 868
+   Comments: 430
+   URL: https://blog.cloudflare.com/project-quantum-leap/
+
+12. Qwen4-35B-A3B
+   Points: 762
+   Comments: 173
+   URL: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+13. Future of Software Is Open Source
+   Points: 117
+   Comments: 83
+   URL: https://bexx.io/post/future-of-software-is-open-source/
+
+14. Post-quantum key exchange in Tailscale v1.106
+   Points: 448
+   Comments: 80
+   URL: https://tailscale.com/blog/pqc-key-exchange
+
+15. MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model
+   Points: 514
+   Comments: 174
+   URL: https://github.com/MiniMax-AI/MiniMax-M4
+
+16. Laravel for COBOL
+   Points: 447
+   Comments: 155
+   URL: https://github.com/pihedy/laravel-cobol
+
+17. Am I a developer or just a good Googler? (2013)
+   Points: 104
+   Comments: 47
+   URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler
+
+18. Prelude 9B open European model
+   Points: 911
+   Comments: 234
+   URL: https://openeurollm.eu/blog/prelude-announcement
+
+19. Plain Text Accounting
+   Points: 36
+   Comments: 4
+   URL: https://plaintextaccounting.org/
+
+20. Man hooks up his 1994 Jeep Cherokee to ChatGPT
+   Points: 232
+   Comments: 123
+   URL: https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding
+
