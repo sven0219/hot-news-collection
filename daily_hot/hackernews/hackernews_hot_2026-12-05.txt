@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-05
+==================================================
+
+1. My OpenAI Dot made a discovery without me asking
+   Points: 358
+   Comments: 147
+   URL: https://echo.ls/dots-cwc/
+
+2. OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+   Points: 127
+   Comments: 75
+   URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+
+3. Did AI rediscover a cryptographic attack NSA had known since 2015?
+   Points: 826
+   Comments: 579
+   URL: https://an.dywa.ng/ecc.html
+
+4. Tinybrowser: A browser running directly in the browser
+   Points: 66
+   Comments: 35
+   URL: https://tinybrowser.ericc.ch/
+
+5. How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519
+   Points: 185
+   Comments: 73
+   URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
+
+6. Make Me a Million-Bench: a benchmark where AIs build companies in the real world
+   Points: 21
+   Comments: 16
+   URL: https://andonlabs.com/evals/mmm-bench
+
+7. OpenAI's matrix multiplication paper solved a harder problem in computer science
+   Points: 126
+   Comments: 17
+   URL: https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/
+
+8. UBS: 3,302 billionaires now hold almost $20T wealth
+   Points: 14
+   Comments: 22
+   URL: https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html
+
+9. CleanYourTV: Remove Ads and Bloat from Android TV and Google TV
+   Points: 461
+   Comments: 164
+   URL: https://cleanyour.tv
+
+10. Into which trinitarian heresy hath ye fallen?
+   Points: 420
+   Comments: 316
+   URL: https://blesswrong.com
+
+11. Claude still falls for old jailbreak exploits
+   Points: 333
+   Comments: 188
+   URL: https://spectrum.ieee.org/anthropic-ipo-security
+
+12. The Demise of Deno
+   Points: 15
+   Comments: 6
+   URL: https://kitsonkelly.com/posts/demise-of-deno
+
+13. Rare books destroyed in truck crash, upending Oakland man's future
+   Points: 228
+   Comments: 69
+   URL: https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/
+
+14. Our next chapter: Thunderbird Technologies Corporation
+   Points: 197
+   Comments: 118
+   URL: https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/
+
+15. Intellectual Debt After Generative AI
+   Points: 525
+   Comments: 363
+   URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/
+
+16. Boris and Tibo: Silicon Valley Embraces the Franchise Player
+   Points: 20
+   Comments: 10
+   URL: https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html
+
+17. Measuring model capabilities for pacing the frontier
+   Points: 160
+   Comments: 73
+   URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+
+18. Open Source Volumetric Capture
+   Points: 142
+   Comments: 1
+   URL: https://ritmps.github.io/chumps/
+
+19. I just heard from a reliable source that ECC P-256 was broken
+   Points: 350
+   Comments: 159
+   URL: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+
+20. The spectrum between coding and vibe coding
+   Points: 172
+   Comments: 104
+   URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026
+
