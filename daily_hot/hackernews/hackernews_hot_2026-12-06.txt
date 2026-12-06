@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-06
+==================================================
+
+1. Owls in Towels
+   Points: 343
+   Comments: 36
+   URL: https://owlsintowels.org/
+
+2. Joint statement from Anthropic and OpenAI on recent advances in cryptography
+   Points: 990
+   Comments: 698
+   URL: https://www.anthropic.com/news/joint-statement-cryptography
+
+3. The bitter lesson for agent memory
+   Points: 181
+   Comments: 61
+   URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+
+4. Open Music Theory
+   Points: 62
+   Comments: 10
+   URL: https://viva.pressbooks.pub/openmusictheory/
+
+5. MAI Transcribe 2.5: The new frontier of speech recognition
+   Points: 15
+   Comments: 1
+   URL: https://microsoft.ai/news/mai-transcribe-2-5/
+
+6. Linux 7.3 on a stock 4 MB Macintosh Plus
+   Points: 84
+   Comments: 23
+   URL: https://github.com/ActionRetro/nugget-linux
+
+7. Gaia unveils two-billion-star map of our galaxy and beyond
+   Points: 33
+   Comments: 7
+   URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+
+8. I gave Claude a $100 drone and some instructions
+   Points: 94
+   Comments: 27
+   URL: https://oleksgorpynich.com/blog/claude-drone
+
+9. OpenBridge, a modern standard for industrial UIs
+   Points: 230
+   Comments: 42
+   URL: https://www.openbridge.no
+
+10. Plato's Key-a rotation and a global scale let an LLM use other's representations
+   Points: 24
+   Comments: 1
+   URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+
+11. OpenSSH: "switch default key type generated to ECDSA NISTP384"
+   Points: 584
+   Comments: 292
+   URL: https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8
+
+12. Two-Photon Mesoscope
+   Points: 6
+   Comments: 0
+   URL: https://github.com/benkrasnow/Two_photon_mesoscope
+
+13. The need for at least a third mobile OS option
+   Points: 167
+   Comments: 132
+   URL: https://blog.ovalerio.net/archives/3359
+
+14. Mistral Vibe: The coding agent for chonky codebases
+   Points: 356
+   Comments: 127
+   URL: https://mistral.ai/products/vibe/
+
+15. DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166
+   Points: 192
+   Comments: 31
+   URL: https://dreamstation.systems/personal/dkimdebian.html
+
+16. Practical Quantum Safe Bitcoin
+   Points: 12
+   Comments: 4
+   URL: https://github.com/EspressoSystems/PQSB
+
+17. Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything
+   Points: 17
+   Comments: 0
+   URL: https://github.com/baidu/Unlimited-SVG/
+
+18. Yes, P-256 is probably cooked
+   Points: 263
+   Comments: 143
+   URL: https://www.int08h.com/post/how-cooked-are-your-keys/
+
+19. Science fiction for people who hate science fiction
+   Points: 90
+   Comments: 152
+   URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/
+
+20. “I know better than you”: Evaluating silent instruction overrides
+   Points: 47
+   Comments: 29
+   URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
+
