@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-07
+==================================================
+
+1. Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>
+   Points: 107
+   Comments: 24
+   URL: https://chetaslua.github.io/pelican-ride/
+
+2. Anonymous Lean proof of resolution of singularities
+   Points: 213
+   Comments: 106
+   URL: https://www.math.ias.edu/~bhatt/resolutions/index.html
+
+3. I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
+   Points: 65
+   Comments: 18
+   URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+
+4. Sovereign Agents: The Pathway to Irreversible Loss of Control
+   Points: 51
+   Comments: 33
+   URL: https://www.cnas.org/publications/reports/sovereign-agents
+
+5. Making open-source models reliable research assistants for mathematicians
+   Points: 831
+   Comments: 302
+   URL: https://hy.tencent.ai/research/hymath?langVersion=en
+
+6. FreeCAD 26.3 released, moving to three releases a year
+   Points: 29
+   Comments: 1
+   URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3
+
+7. Hardware design rules you should never break
+   Points: 39
+   Comments: 6
+   URL: https://predictabledesigns.com/hardware-design-rules-never-break/
+
+8. NSA weighing restrictions on AI-powered cryptography work
+   Points: 234
+   Comments: 226
+   URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
+
+9. Open source firmware for MediaTek MT7601U USB WiFi cards
+   Points: 140
+   Comments: 39
+   URL: https://github.com/matu6968/open-mt7601u-fw
+
+10. Cracking the cryptogram in a Zürich law firm's window
+   Points: 467
+   Comments: 76
+   URL: https://www.dogatekin.com/blog/zurich-cryptogram/
+
+11. I randomly started caring about coconut water
+   Points: 387
+   Comments: 263
+   URL: https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html
+
+12. LLM UI smells and how to avoid them
+   Points: 858
+   Comments: 293
+   URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+
+13. Startup Loaned Its CEO $4.6M for a House. Co-Founder Who Questioned Fired
+   Points: 49
+   Comments: 9
+   URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246
+
+14. Show HN: German Enigma Machine Walkthrough
+   Points: 100
+   Comments: 9
+   URL: https://raemond.com/enigma/
+
+15. The Arraylist That Never Moves
+   Points: 19
+   Comments: 3
+   URL: https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html
+
+16. Mt. Gox still hasn't finished paying creditors, 12 years on
+   Points: 287
+   Comments: 190
+   URL: https://blog.everstrike.io/mt-gox-repayment-timeline/
+
+17. Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2
+   Points: 106
+   Comments: 29
+   URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion
+
+18. The Proof in the Code
+   Points: 10
+   Comments: 0
+   URL: https://www.quantabooks.org/books/the-proof-in-the-code/
+
+19. Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI
+   Points: 556
+   Comments: 326
+   URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi
+
+20. Claude now burns your own tokens preparing bug reports for Anthropic
+   Points: 254
+   Comments: 65
+   URL: https://twitter.com/game00dev/status/2129709935953076495
+
