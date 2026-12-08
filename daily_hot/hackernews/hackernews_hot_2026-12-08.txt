@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-08
+==================================================
+
+1. Unprivileged users can hijack TCP ports on Linux kernels since 4.11
+   Points: 598
+   Comments: 139
+   URL: https://www.openwall.com/lists/oss-security/2026/12/07/3
+
+2. Thank You HN: Six Years of Mathematics
+   Points: 961
+   Comments: 110
+   URL: https://news.ycombinator.com/item?id=50798828
+
+3. Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'
+   Points: 242
+   Comments: 122
+   URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+
+4. Finding a zero-day RCE in Zoom's custom video codec
+   Points: 189
+   Comments: 27
+   URL: https://mrbruh.com/zoom/
+
+5. Ask HN: Is learning a waste of time?
+   Points: 654
+   Comments: 565
+   URL: https://news.ycombinator.com/item?id=50797973
+
+6. Neural Deformable Optimizer: a learned iterative solver for cloth simulation
+   Points: 108
+   Comments: 12
+   URL: https://zhoujingyu.com/nedo/
+
+7. 21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets
+   Points: 265
+   Comments: 83
+   URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+
+8. Ask HN: Is AI "Skill" Irrelevant?
+   Points: 332
+   Comments: 298
+   URL: https://news.ycombinator.com/item?id=50796504
+
+9. They are vibecoding in the field
+   Points: 551
+   Comments: 304
+   URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/
+
+10. Zeit AI (YC S24) is hiring a product engineer (London)
+   Points: 1
+   Comments: 0
+   URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593
+
+11. Cohere Transcribe 2: Open-Weight Speech Recognition
+   Points: 356
+   Comments: 105
+   URL: https://cohere.com/blog/transcribe-2
+
+12. Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
+   Points: 232
+   Comments: 124
+   URL: https://twitter.com/__alpoge__/status/2130080183470411888
+
+13. Real Tracks Are Becoming Too Expensive for Racing Games
+   Points: 61
+   Comments: 54
+   URL: https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games
+
+14. Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years
+   Points: 32
+   Comments: 10
+   URL: https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/
+
+15. From a 2000 Motorola T900 pager to an ESP32 Meshtastic node
+   Points: 34
+   Comments: 1
+   URL: https://est900.com/writeup
+
+16. Show HN: I found a dead Microsoft URL on a $3 shirt and registered it
+   Points: 331
+   Comments: 72
+   URL: https://defyallchallenges.com/
+
+17. Small acts of kindness matter more than you think (2023)
+   Points: 360
+   Comments: 213
+   URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+
+18. Critical Vulnerability Chain in TeamViewer Clients
+   Points: 551
+   Comments: 149
+   URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+
+19. First footage of an anglerfish sucking prey into its toothed maw
+   Points: 90
+   Comments: 22
+   URL: https://www.cbc.ca/lite/story/9.7447059
+
+20. Beyond the Theorem Economy
+   Points: 89
+   Comments: 25
+   URL: https://davidbessis.substack.com/p/beyond-the-theorem-economy
+
