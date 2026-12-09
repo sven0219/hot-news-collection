@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-09
+==================================================
+
+1. Anneal – Formal verification for Rust programs in Lean 4
+   Points: 247
+   Comments: 84
+   URL: https://github.com/google/anneal
+
+2. The Intel 8087 chip: logarithm algorithms
+   Points: 38
+   Comments: 7
+   URL: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
+
+3. Nano Banana 3
+   Points: 1022
+   Comments: 494
+   URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+
+4. Kodak Revives Microfilm for Long-Term Records Preservation
+   Points: 62
+   Comments: 25
+   URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+
+5. Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+   Points: 332
+   Comments: 122
+   URL: https://web.eecs.umich.edu/~paulgrub/essay.html
+
+6. Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256
+   Points: 118
+   Comments: 19
+   URL: https://twitter.com/paulmillr/status/2129049156719427881
+
+7. On Donald Knuth’s lecture “Claude and The Art of Computer Programming”
+   Points: 846
+   Comments: 563
+   URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+
+8. Vega
+   Points: 389
+   Comments: 92
+   URL: https://www.nianticspatial.com/blog/vega
+
+9. Daemonless.io: Over 160 native FreeBSD OCI containers
+   Points: 44
+   Comments: 3
+   URL: https://daemonless.io/
+
+10. State of AI, 2026
+   Points: 440
+   Comments: 148
+   URL: https://openrouter.ai/state-of-ai/2026
+
+11. The 10 Levels of Shader Math
+   Points: 16
+   Comments: 2
+   URL: https://fragcoord.xyz/t/tf1bv2g5
+
+12. Building a networking switch ASIC chip
+   Points: 32
+   Comments: 1
+   URL: https://essenceia.github.io/projects/expresso/
+
+13. Why did big pharmaceutical companies abandon antibiotics?
+   Points: 160
+   Comments: 129
+   URL: https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies
+
+14. Windows Subsystem for macOS
+   Points: 103
+   Comments: 56
+   URL: https://github.com/mxhm11cr/WSM
+
+15. Local LLM development is here?
+   Points: 349
+   Comments: 324
+   URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+
+16. Cloudflare CLI (cf) 1.0 is now generally available
+   Points: 164
+   Comments: 49
+   URL: https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
+
+17. Ask HN: I'm burned out
+   Points: 843
+   Comments: 460
+   URL: https://news.ycombinator.com/item?id=50808749
+
+18. The New Autodidacts
+   Points: 167
+   Comments: 66
+   URL: https://yalereview.org/article/charlie-tyson-new-autodidacts
+
+19. Lapis Lazuli Found in Japan for First Time in Niigata
+   Points: 60
+   Comments: 11
+   URL: https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/
+
+20. I am curious about the anti-AI motivations
+   Points: 120
+   Comments: 261
+   URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907
+
