@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-10
+==================================================
+
+1. Danish nonprofit Facebook alternative passed its two-year user goal in two days
+   Points: 86
+   Comments: 13
+   URL: https://maccus.fr/en/theta-danish-social-network/
+
+2. Cloudflare's forced withdrawal of 1.1.1.1 from Belgium
+   Points: 281
+   Comments: 184
+   URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+
+3. Run iOS 27 as an App on Android
+   Points: 325
+   Comments: 120
+   URL: https://github.com/tiann/iDroid
+
+4. Apple tests locking iPhone apps over missed device payments
+   Points: 49
+   Comments: 39
+   URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+
+5. The internet needs new locks. Don't let NSA pick them
+   Points: 1138
+   Comments: 440
+   URL: https://soghoian.net/blog/internet-needs-new-locks/
+
+6. Vevo Is Ending Operations, but the Music Videos Will Remain
+   Points: 110
+   Comments: 57
+   URL: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
+
+7. Stolen ebike recovery, the FLIT way
+   Points: 39
+   Comments: 33
+   URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/
+
+8. Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall
+   Points: 43
+   Comments: 12
+   URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+
+9. Surviving the RAMpocalypse: swap, zram and zswap on Linux
+   Points: 200
+   Comments: 66
+   URL: https://blog.bosscher.ch/posts/linux_memory_hierarchy/
+
+10. Meta's Universal Brain Model: one encoder for five brain devices, 113k hours
+   Points: 253
+   Comments: 146
+   URL: https://github.com/facebookresearch/universal-brain
+
+11. Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)
+   Points: 189
+   Comments: 42
+   URL: https://www.fortiguard.com/psirt/FG-IR-26-290
+
+12. Why Postgres synchronous replication doesn't have to cost 3x
+   Points: 16
+   Comments: 1
+   URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x
+
+13. Olo – A whole desktop for Linux, in the spirit of BeOS
+   Points: 467
+   Comments: 229
+   URL: https://olo-desktop.com/
+
+14. Toaster – Turns whatever’s playing into live Strudel code
+   Points: 109
+   Comments: 18
+   URL: https://toaster.locust.lol
+
+15. Learning differential equations from noisy time series on CPU in O(1) memory
+   Points: 31
+   Comments: 2
+   URL: https://causisresearch.com/notes/odes-in-constant-memory/
+
+16. Oranges (2002)
+   Points: 6
+   Comments: 1
+   URL: https://zefrank.com/oranges/
+
+17. Simplefold2: Efficient Biomolecular Co-Folding with Transformers
+   Points: 38
+   Comments: 0
+   URL: https://github.com/apple-aiml-research/ml-simplefold
+
+18. .NET Framework flaw lets unauthenticated attackers run code
+   Points: 257
+   Comments: 102
+   URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+
+19. Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation
+   Points: 188
+   Comments: 77
+   URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
+
+20. A better description of LSM trees
+   Points: 36
+   Comments: 2
+   URL: https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/
+
