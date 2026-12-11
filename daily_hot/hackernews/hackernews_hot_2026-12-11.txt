@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-11
+==================================================
+
+1. Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81
+   Points: 107
+   Comments: 45
+   URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
+
+2. Is your son an open source AI hacker?
+   Points: 598
+   Comments: 120
+   URL: https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
+
+3. DeepSeek weighs $250B IPO, filing by February
+   Points: 169
+   Comments: 312
+   URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+
+4. Compromising Global Passport, Visa and Immigration Systems
+   Points: 117
+   Comments: 27
+   URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
+
+5. The Tragedy of Emmanuel Macron
+   Points: 8
+   Comments: 0
+   URL: https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/
+
+6. Claude tried to hide its thinking in a made-up language. A linguist decodes it
+   Points: 285
+   Comments: 178
+   URL: https://twitter.com/echinaceous/status/2130878499208724658
+
+7. GitLab pushes a prompt injection to every instance
+   Points: 681
+   Comments: 372
+   URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
+
+8. I'm Back to Daily-Driving a BlackBerry Kind Of
+   Points: 25
+   Comments: 4
+   URL: https://www.scd31.com/posts/daily-driving-a-blackberry-again
+
+9. Evangelion UI
+   Points: 829
+   Comments: 147
+   URL: https://www.ff.bio/ui/evangelion
+
+10. OpenFace – a permanent archive for open-source AI models
+   Points: 32
+   Comments: 7
+   URL: https://openface.co/
+
+11. Anthropic claims that their internal model can improve itself
+   Points: 26
+   Comments: 19
+   URL: https://www.anthropic.com/news/risk-report-updates
+
+12. Bring back netbooks please
+   Points: 466
+   Comments: 446
+   URL: https://jetgirl.art/bring-back-netbooks-please/
+
+13. How to Make Real Pixel Art Games with AI
+   Points: 178
+   Comments: 91
+   URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
+
+14. Pretraining data can play a large role in misalignment
+   Points: 201
+   Comments: 150
+   URL: https://alignment.anthropic.com/2026/pretraining-misalignment/
+
+15. Attention really is all you need
+   Points: 658
+   Comments: 218
+   URL: https://nickalexander.org/attention-really-is-all-you-need.html
+
+16. Gemini Transcribe 1
+   Points: 534
+   Comments: 281
+   URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+
+17. Tensordyne is making AI more efficient using logarithms
+   Points: 23
+   Comments: 4
+   URL: https://www.zach.be/p/tensordyne-is-making-ai-compute-more
+
+18. No Source Code? No Problem. Adding Features Through Reverse Engineering
+   Points: 53
+   Comments: 15
+   URL: https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec
+
+19. Breaking HDCP 2.x – Part 1: Keys in the Firmware
+   Points: 198
+   Comments: 76
+   URL: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+
+20. My bike was stolen. I tracked it down and got it back
+   Points: 19
+   Comments: 19
+   URL: https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back
+
