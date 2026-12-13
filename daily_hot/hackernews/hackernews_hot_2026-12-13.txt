@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-13
+==================================================
+
+1. Memory safe C and C++, checked at compile time
+   Points: 157
+   Comments: 74
+   URL: https://safe-c-project.github.io/
+
+2. Ask HN: What are you optimistic about?
+   Points: 120
+   Comments: 234
+   URL: https://news.ycombinator.com/item?id=50872798
+
+3. I found re-used images in Alzheimer's papers
+   Points: 540
+   Comments: 244
+   URL: https://science.caseyhandmer.com/alzheimers/
+
+4. The extended Riemann hypothesis
+   Points: 377
+   Comments: 196
+   URL: https://math.mit.edu/~drew/erh/
+
+5. Ace Music V1 Flash: Local open weight text to song
+   Points: 15
+   Comments: 10
+   URL: https://github.com/ACE-Music/ACE-Music-V1-Flash
+
+6. The abc conjecture [pdf]
+   Points: 560
+   Comments: 524
+   URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
+
+7. Extracting Smart Home Device Firmware with Electromagnetic Fault Injection
+   Points: 101
+   Comments: 8
+   URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md
+
+8. Installing PWA just became way easier
+   Points: 198
+   Comments: 79
+   URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+
+9. Oxford Handbooks
+   Points: 36
+   Comments: 14
+   URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk
+
+10. Cat Petting Simulator
+   Points: 315
+   Comments: 100
+   URL: https://pet-the-cat.pages.dev/
+
+11. S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors
+   Points: 87
+   Comments: 14
+   URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/
+
+12. The CertiRocq Verified Compiler
+   Points: 7
+   Comments: 0
+   URL: https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/
+
+13. Tracing PostgreSQL Production Builds with eBPF and Dwarf
+   Points: 11
+   Comments: 0
+   URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html
+
+14. RScode: A VSCode Clone in Rust
+   Points: 45
+   Comments: 13
+   URL: https://github.com/rokartur/rscode
+
+15. TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+   Points: 344
+   Comments: 71
+   URL: https://github.com/McFredward/TableTop-Beamer
+
+16. OriDomi – fold the DOM like paper
+   Points: 44
+   Comments: 4
+   URL: https://oridomi.dmotz.net/
+
+17. Ask HN: What are your favorite niche books?
+   Points: 406
+   Comments: 455
+   URL: https://news.ycombinator.com/item?id=50865757
+
+18. MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more
+   Points: 345
+   Comments: 102
+   URL: https://www.openwall.com/lists/oss-security/2026/12/12/5
+
+19. How Diplomats See the World
+   Points: 757
+   Comments: 184
+   URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+
+20. Acorn Computers co-founder Chris Curry dies aged 80
+   Points: 225
+   Comments: 55
+   URL: https://www.bbc.co.uk/news/articles/cw62p1pevy79o
+
