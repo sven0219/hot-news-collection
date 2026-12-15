@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-15
+==================================================
+
+1. Researcher releases iOS zero-day after no response from Apple
+   Points: 491
+   Comments: 176
+   URL: https://github.com/lostfnm/hotd0g
+
+2. Principles of Loop Engineering
+   Points: 376
+   Comments: 248
+   URL: https://jonathannen.com/principles-of-loop-engineering/
+
+3. ChatGPT: Chat, Work and Codex now share usage limits
+   Points: 27
+   Comments: 8
+   URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+
+4. Ask HN: How do I stop getting dumber
+   Points: 144
+   Comments: 143
+   URL: https://news.ycombinator.com/item?id=50906074
+
+5. Perplexity: The Browser in the Agent API
+   Points: 54
+   Comments: 25
+   URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
+
+6. This Weight Does Not Spark Joy
+   Points: 50
+   Comments: 3
+   URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/
+
+7. ZRuby: A Ruby Implementation in Zig
+   Points: 28
+   Comments: 1
+   URL: https://github.com/tenderlove/zruby
+
+8. Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect
+   Points: 47
+   Comments: 27
+   URL: https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html
+
+9. Polish Diacritics: How To?
+   Points: 97
+   Comments: 57
+   URL: https://www.twardoch.com/download/polishhowto/index.html
+
+10. GPT-6.3 Astra is a beast at video creation and 3D modeling
+   Points: 834
+   Comments: 397
+   URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+
+11. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+   Points: 15
+   Comments: 0
+   URL: https://arxiv.org/abs/2612.19018
+
+12. Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
+   Points: 116
+   Comments: 35
+   URL: https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4
+
+13. Go Contributions in the LLM Era
+   Points: 27
+   Comments: 0
+   URL: https://go.dev/blog/llm-era
+
+14. Skydive
+   Points: 1620
+   Comments: 1384
+   URL: https://openai.com/index/meet-skydive/
+
+15. Sprites 2
+   Points: 8
+   Comments: 2
+   URL: https://docs.fly.io/sprites/sprites-2/overview
+
+16. Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act
+   Points: 90
+   Comments: 36
+   URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/
+
+17. The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB
+   Points: 8
+   Comments: 0
+   URL: https://jo3-l.dev/posts/chonky-sdk/
+
+18. "Christmascene": A Christmas tree illuminated by quantum physics
+   Points: 47
+   Comments: 4
+   URL: https://www.admin.ch/en/newnsb/zxLuwCDmpUy5
+
+19. Show HN: QR Torture Lab – 112 simulated QR code stress tests
+   Points: 11
+   Comments: 2
+   URL: https://threedollarqrcode.com/qr-print-lab/
+
+20. Spanish court has ordered Proton to comply with LaLiga's request and block sites
+   Points: 57
+   Comments: 38
+   URL: https://twitter.com/ProtonVPN/status/2132843995231666445
+
