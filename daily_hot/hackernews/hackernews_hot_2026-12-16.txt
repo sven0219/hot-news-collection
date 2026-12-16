@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-16
+==================================================
+
+1. Fiat EV for €9990
+   Points: 38
+   Comments: 25
+   URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
+
+2. Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]
+   Points: 699
+   Comments: 177
+   URL: https://www.youtube.com/watch?v=1Lka-hNXP74
+
+3. Researcher releases iOS zero-day after no response from Apple
+   Points: 2207
+   Comments: 1097
+   URL: https://github.com/lostfnm/hotd0g
+
+4. AI attack tools are making margin calls on tech debt
+   Points: 236
+   Comments: 154
+   URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
+
+5. OpenPilot 1.0
+   Points: 883
+   Comments: 312
+   URL: https://blog.comma.ai/openpilot1.0/
+
+6. Myths of Maths: The Golden Ratio
+   Points: 29
+   Comments: 5
+   URL: https://plus.maths.org/myths-maths-golden-ratio
+
+7. Privacy and Security Notice: Health100 Personal Health Records Privacy Policy
+   Points: 372
+   Comments: 106
+   URL: https://www.health100.com/phr_privacy_policy
+
+8. Gemini Decision 2
+   Points: 437
+   Comments: 127
+   URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+
+9. North Korea behind 83% of global crypto theft in 2026, report says
+   Points: 47
+   Comments: 15
+   URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/
+
+10. Elliptic Curve Discrete Logarithms in L[1/2] Time
+   Points: 111
+   Comments: 34
+   URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026
+
+11. I figured out how to handle cell phones in my classroom
+   Points: 351
+   Comments: 262
+   URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
+
+12. Leaving Their Markt: Hamburg's Old Markets
+   Points: 5
+   Comments: 0
+   URL: https://alsterrunde.com/leaving-their-markt-hamburgs-old-markets/
+
+13. Way faster lossless compression with LLMs
+   Points: 136
+   Comments: 67
+   URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/
+
+14. Al Leong, 'Most Killed Man in Hollywood,' Dies at 74
+   Points: 72
+   Comments: 14
+   URL: https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/
+
+15. New Number Theory Results
+   Points: 46
+   Comments: 13
+   URL: https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/
+
+16. A one-instruction set computer (OISC)
+   Points: 22
+   Comments: 1
+   URL: https://en.wikipedia.org/wiki/One-instruction_set_computer
+
+17. We call upon Congress to protect open source and open-weight A.I.
+   Points: 817
+   Comments: 277
+   URL: https://openintelligence.foundation/protect-open-models/
+
+18. Hospital closures cut patient mortality by shifting patients to better hospitals
+   Points: 127
+   Comments: 83
+   URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366
+
+19. The 'magical' Shell history: Atuin
+   Points: 58
+   Comments: 29
+   URL: https://swissmakers.ch/en/shell-history-atuin/
+
+20. Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound
+   Points: 59
+   Comments: 14
+   URL: https://sparkyniner.github.io/undertone/
+
