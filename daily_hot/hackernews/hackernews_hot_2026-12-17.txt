@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-17
+==================================================
+
+1. Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving
+   Points: 621
+   Comments: 252
+   URL: https://news.ycombinator.com/item?id=50927980
+
+2. The end of Anna's Archive
+   Points: 2547
+   Comments: 626
+   URL: https://annas-archive.gl/
+
+3. Own Your Phone
+   Points: 802
+   Comments: 245
+   URL: https://www.ownyourphone.org/
+
+4. Linux privilege escalation on every kernel from v4.20
+   Points: 181
+   Comments: 57
+   URL: https://seclists.org/oss-sec/2026/q4/1214
+
+5. PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'
+   Points: 66
+   Comments: 7
+   URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x
+
+6. Tapping Don't Allow did not stop an app from accessing camera in iOS
+   Points: 371
+   Comments: 102
+   URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+
+7. Upcoming Critical PHP Security Release
+   Points: 170
+   Comments: 100
+   URL: https://www.php.net/archive/2026.php
+
+8. Gemini Live 1 and Gemini Live Duplex 1
+   Points: 251
+   Comments: 102
+   URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+
+9. Show HN: I'm 80 and built a wisdom playground with AI
+   Points: 165
+   Comments: 36
+   URL: https://wisdomtable.ai/
+
+10. Redis confirms breach: 8.4 MB of backups from 26 customer databases taken
+   Points: 294
+   Comments: 79
+   URL: https://redis.io/blog/security-incident-redis-development-systems-122026/
+
+11. One of the Largest Crab Aggregations Ever Recorded [video]
+   Points: 27
+   Comments: 3
+   URL: https://www.youtube.com/watch?v=LrsSWNXLFyc
+
+12. AI undermines decades of research on effective problem solving
+   Points: 403
+   Comments: 182
+   URL: https://www.fast.ai/posts/2026-12-09-problem-finding/
+
+13. Windscribe Is Leaving Canada
+   Points: 118
+   Comments: 13
+   URL: https://windscribe.com/blog/windscribe-is-leaving-canada/
+
+14. Micron and Apple expand partnership with American-made memory
+   Points: 445
+   Comments: 204
+   URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+
+15. A woman buried in France 23k years ago carried Siberian DNA
+   Points: 12
+   Comments: 1
+   URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635
+
+16. Opensky – Open-source alternative to OpenAI Skydive
+   Points: 456
+   Comments: 118
+   URL: https://github.com/saadkamal/opensky
+
+17. CU scientists discover first new land mammal from the US in 8 decades
+   Points: 54
+   Comments: 4
+   URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades
+
+18. Muse Ember 1.1
+   Points: 142
+   Comments: 58
+   URL: https://dev.meta.ai/models/muse-ember
+
+19. Xorg-Server 26.1.0
+   Points: 146
+   Comments: 68
+   URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html
+
+20. Pixel Art for an Incompetent Artist
+   Points: 9
+   Comments: 3
+   URL: https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/
+
