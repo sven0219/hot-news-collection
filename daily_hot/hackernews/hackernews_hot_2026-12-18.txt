@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-18
+==================================================
+
+1. Mistral 5 Nano and Flash
+   Points: 1036
+   Comments: 283
+   URL: https://mistral.ai/news/mistral-5/
+
+2. Bill C-22's passage is a generational mistake
+   Points: 1311
+   Comments: 362
+   URL: https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake
+
+3. Keycloak authentication bypass/account takeover vulnerability
+   Points: 291
+   Comments: 75
+   URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227
+
+4. Mathocalypse Tracker
+   Points: 69
+   Comments: 44
+   URL: https://defensesindepth.bio/mathocalypse-tracker/
+
+5. Gmail "Send as" for third-party accounts is staying
+   Points: 64
+   Comments: 29
+   URL: https://support.google.com/mail/answer/17101213?hl=en
+
+6. Goodbye Electron: Native desktop and web on Rune
+   Points: 833
+   Comments: 486
+   URL: https://opencode.ai/changelog/v2.6.0
+
+7. Internet Friends
+   Points: 2035
+   Comments: 418
+   URL: https://xkcd.com/3338/
+
+8. 1Password autofill leaked name, email and partial card numbers
+   Points: 356
+   Comments: 174
+   URL: https://www.terra.security/blog/1leak-1password-autofill-leak
+
+9. Claude Conjectures
+   Points: 510
+   Comments: 297
+   URL: https://www.anthropic.com/conjectures
+
+10. Magnolia, a free post-quantum CA operated in Europe
+   Points: 186
+   Comments: 23
+   URL: https://blog.magnolia-ca.eu/hello/
+
+11. Π1: Expanding the Horizon of Physical Autonomy
+   Points: 49
+   Comments: 8
+   URL: https://www.pi.website/blog/pi1
+
+12. Unshredding the Epstein Files
+   Points: 464
+   Comments: 171
+   URL: https://thijs.net/posts/epstein-files-unshredded
+
+13. Google Search now forcing login after 30 results
+   Points: 393
+   Comments: 228
+   URL: https://www.seroundtable.com/google-search-login-30-results-42783.html
+
+14. Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed
+   Points: 49
+   Comments: 12
+   URL: https://github.com/FedNazar/KittenRed
+
+15. UK House of Lords to be scrapped in Burnham's 10-year plan
+   Points: 290
+   Comments: 305
+   URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt
+
+16. BX3D Engine for NES
+   Points: 125
+   Comments: 16
+   URL: https://www.bxfoundry.com/bx3d/
+
+17. Ask HN: Google disabled my company's billing mail out of the blue
+   Points: 645
+   Comments: 245
+   URL: https://news.ycombinator.com/item?id=50936177
+
+18. Sprites (YC W22) is hiring an AI harness engineer in San Francisco
+   Points: 1
+   Comments: 0
+   URL: https://www.workatastartup.com/jobs/131519
+
+19. Superconductivity in high-pressure hydrides confirmed near the ice point
+   Points: 110
+   Comments: 92
+   URL: https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides
+
+20. Show HN: Whiteboard (YC W26) – code review for the 10k-line PR
+   Points: 33
+   Comments: 14
+   URL: https://whiteboard.build/
+
