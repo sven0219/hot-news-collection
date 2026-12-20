@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-20
+==================================================
+
+1. Don't pay Claude API rates
+   Points: 462
+   Comments: 222
+   URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+
+2. Claudnt: A chatbot that refuses every request
+   Points: 45
+   Comments: 9
+   URL: https://www.daniellitt.com/research-preview/
+
+3. Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code
+   Points: 1145
+   Comments: 377
+   URL: https://news.ycombinator.com/item?id=50968353
+
+4. The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q
+   Points: 63
+   Comments: 25
+   URL: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture
+
+5. What code looks like when you're blind
+   Points: 230
+   Comments: 38
+   URL: https://quin.fyi/posts/what-code-looks-like.html
+
+6. Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs
+   Points: 17
+   Comments: 5
+   URL: https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133
+
+7. City Wikis could make the internet kinda fun again
+   Points: 183
+   Comments: 59
+   URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again
+
+8. Woman experienced 'hibernation-like' state in winter for more than 30 years
+   Points: 207
+   Comments: 112
+   URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter
+
+9. Notes from atop the A.I. summit
+   Points: 157
+   Comments: 91
+   URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
+
+10. FLAME: Modified LAME MP3 encoder
+   Points: 131
+   Comments: 50
+   URL: https://github.com/marcoarment/flame
+
+11. Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel
+   Points: 74
+   Comments: 5
+   URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html
+
+12. Anthropic is becoming one of the greatest threats to scientific freedom
+   Points: 2085
+   Comments: 729
+   URL: https://twitter.com/mark_k/status/2134189805395120497
+
+13. Brilliant computer chip Diné weaving
+   Points: 141
+   Comments: 19
+   URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
+
+14. 1Password to stop using Linux devices after fake job interview led to breach
+   Points: 283
+   Comments: 260
+   URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
+
+15. OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ
+   Points: 67
+   Comments: 18
+   URL: https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026
+
+16. MIT + NO CLAUDE License (MITNC-1.0)
+   Points: 1712
+   Comments: 411
+   URL: https://github.com/the-shop/mitnc
+
+17. SSHush – a policy-aware SSH agent
+   Points: 39
+   Comments: 9
+   URL: https://sshu.sh/
+
+18. ADHD Simulator
+   Points: 171
+   Comments: 106
+   URL: https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html
+
+19. Signal Desktop Retains Contact Info After You Delete a Chat
+   Points: 48
+   Comments: 17
+   URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/
+
+20. The Core Math Behind Transformers Was Invented in Soviet Georgia
+   Points: 57
+   Comments: 12
+   URL: https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01
+
