@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-21
+==================================================
+
+1. Goodbye, Anthropic
+   Points: 232
+   Comments: 114
+   URL: https://verne.sh/goodbye-anthropic/
+
+2. Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
+   Points: 112
+   Comments: 28
+   URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
+
+3. I got a live feed of everyone's Gemini chat titles
+   Points: 529
+   Comments: 162
+   URL: https://paul.koeck.dev/writeups/gemini-chat-titles
+
+4. Japan's smartphone act at one year: app fees fall, 4% switched browser or search
+   Points: 67
+   Comments: 20
+   URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+
+5. Mistral 5 Architecture Notes
+   Points: 365
+   Comments: 48
+   URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html
+
+6. EY study: 58% employees say checking the output of AI agents takes more effort
+   Points: 11
+   Comments: 3
+   URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+
+7. Ask HN: What are your predictions for 2027?
+   Points: 409
+   Comments: 959
+   URL: https://news.ycombinator.com/item?id=50977627
+
+8. Anthropic's developer backlash has officially broken a GitHub record
+   Points: 180
+   Comments: 112
+   URL: https://twitter.com/hanoverr56/status/2134663585133412667
+
+9. Anthropic to block Claude from being used to pretrain new AI models
+   Points: 89
+   Comments: 16
+   URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+
+10. Mixture-of-Loops Transformer
+   Points: 46
+   Comments: 2
+   URL: https://arxiv.org/abs/2611.34923
+
+11. Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)
+   Points: 52
+   Comments: 6
+   URL: https://news.ycombinator.com/item?id=50983558
+
+12. The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer
+   Points: 153
+   Comments: 53
+   URL: https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer
+
+13. Hacks went exponential in 2026 – CVEs hit a 32x pace
+   Points: 135
+   Comments: 77
+   URL: https://www.petervijeh.com/projects/hacks-and-outages
+
+14. OpenAI halts AI experiment after agents begin pursuing own goals
+   Points: 54
+   Comments: 14
+   URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+
+15. A 17 year old macOS bug
+   Points: 162
+   Comments: 19
+   URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug
+
+16. Iskierka – programming language for synthetic data generation
+   Points: 58
+   Comments: 4
+   URL: https://github.com/wojfil/iskierka
+
+17. It took me 13 years to build a successor to Excel VBA
+   Points: 9
+   Comments: 1
+   URL: https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor
+
+18. Show HN: A web browser for going down rabbit holes
+   Points: 437
+   Comments: 191
+   URL: https://news.ycombinator.com/item?id=50975131
+
+19. Show HN: Which way should your coffee lid hole point?
+   Points: 55
+   Comments: 39
+   URL: https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html
+
+20. I Quit My Job
+   Points: 9
+   Comments: 1
+   URL: https://www.lowimpactfruit.com/p/i-quit-my-job
+
