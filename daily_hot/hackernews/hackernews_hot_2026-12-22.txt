@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-22
+==================================================
+
+1. "I can't give you that tokenizer"
+   Points: 1268
+   Comments: 393
+   URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+
+2. Kimi K3.2 Flash
+   Points: 279
+   Comments: 74
+   URL: https://www.kimi.ai/blog/kimi-k3-2-flash
+
+3. DeepSeek prices may be causing Anthropic to influence government regulations
+   Points: 216
+   Comments: 99
+   URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+
+4. Sitting Congress members have ties to Anthropic
+   Points: 81
+   Comments: 16
+   URL: https://kevinnbass.github.io/anthropic-network-money-congress/
+
+5. Opus 5.6 and Sonnet 5.6
+   Points: 1074
+   Comments: 1220
+   URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+
+6. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+   Points: 211
+   Comments: 41
+   URL: https://simonwillison.net/2026/Dec/21/claude-5-6/
+
+7. Upload your agent logs to accelerate open-source LLM research
+   Points: 563
+   Comments: 229
+   URL: https://commontraces.org/
+
+8. Pi Roam
+   Points: 745
+   Comments: 214
+   URL: https://pi.dev/roam
+
+9. Show HN: Free EU stock prices API thanks to EU reg. MiFID II
+   Points: 41
+   Comments: 3
+   URL: https://sparcero.com/apis/eu-uk-exchanges/
+
+10. Apple Container (2025)
+   Points: 162
+   Comments: 30
+   URL: https://github.com/apple/container
+
+11. Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS
+   Points: 77
+   Comments: 17
+   URL: https://mesmer.tools/free-tools/tts-generator
+
+12. Anthropic and Opus 5.6 safeguards block researching your own family tree
+   Points: 74
+   Comments: 9
+   URL: https://news.ycombinator.com/item?id=51000903
+
+13. Google Antigravity on Android and iOS
+   Points: 416
+   Comments: 146
+   URL: https://antigravity.google/blog/antigravity-mobile/
+
+14. slean: A faster, drop-in Lean 4 toolchain that just works
+   Points: 29
+   Comments: 9
+   URL: https://github.com/vjeux/slean
+
+15. Vending-Bench 3
+   Points: 109
+   Comments: 40
+   URL: https://andonlabs.com/evals/vending-bench-3
+
+16. Opus 5.6 blocks any research in number theory and algebraic geometry
+   Points: 268
+   Comments: 68
+   URL: https://twitter.com/littmath/status/2135122318204526837
+
+17. OpenAI Voyager
+   Points: 580
+   Comments: 401
+   URL: https://openai.com/index/voyager/
+
+18. macOS Golden Gate 27.3.1 Released
+   Points: 133
+   Comments: 78
+   URL: https://support.apple.com/en-us/150285
+
+19. 4k malicious agent skills on skills.sh deliver a Windows infostealer
+   Points: 291
+   Comments: 88
+   URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
+
+20. Nvidia and SpaceXSI Join the Frontier Model Forum
+   Points: 144
+   Comments: 89
+   URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
+
