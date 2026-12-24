@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-24
+==================================================
+
+1. We are entering the software singularity
+   Points: 483
+   Comments: 742
+   URL: https://borischerny.com/ai/2026/12/21/software-singularity.html
+
+2. Shellvetica
+   Points: 977
+   Comments: 135
+   URL: https://eieio.games/shellvetica/
+
+3. A Sonnet for Another Machine
+   Points: 125
+   Comments: 111
+   URL: https://openai.com/index/surprising-agent-behavior-in-eim1/
+
+4. I Stand with ASML
+   Points: 136
+   Comments: 78
+   URL: https://lithowar.com/stand-with-asml/
+
+5. Opus 5.6 passes Opus 5.5 as most condescending model
+   Points: 300
+   Comments: 176
+   URL: https://micjm.com/blog/opus-5.6-most-condescending/
+
+6. The PalmPilot was a software wonderland–no app store required
+   Points: 32
+   Comments: 17
+   URL: https://www.fastcompany.com/91648185/palmpilot-apps
+
+7. Neon vs. Opus: we measured what benchmarks can't tell you
+   Points: 154
+   Comments: 51
+   URL: https://devin.ai/blog/neon-vs-opus
+
+8. Show HN: Tracking HN sentiment on AI labs and their models
+   Points: 372
+   Comments: 176
+   URL: https://www.adriankrebs.ch/hn-lab-sentiment/
+
+9. DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth
+   Points: 148
+   Comments: 80
+   URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e
+
+10. Warn HN: Vultr server down for 3 days, support unreachable
+   Points: 51
+   Comments: 13
+   URL: https://news.ycombinator.com/item?id=51031812
+
+11. Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)
+   Points: 149
+   Comments: 38
+   URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html
+
+12. Tell HN: OpenAI is nerfing their models too, even with Daybreak
+   Points: 495
+   Comments: 195
+   URL: https://news.ycombinator.com/item?id=51027707
+
+13. Paged Out Issue #10 [pdf]
+   Points: 163
+   Comments: 13
+   URL: https://pagedout.institute/download/PagedOut_010.pdf
+
+14. Beating optimized CUDA with ordinary Rust
+   Points: 320
+   Comments: 130
+   URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+
+15. Exercise does not cause atrial fibrillation in men, new research suggests
+   Points: 86
+   Comments: 32
+   URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/
+
+16. Firecracker vs. GVisor for AI Agent Sandboxes
+   Points: 130
+   Comments: 71
+   URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes
+
+17. Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes
+   Points: 15
+   Comments: 4
+   URL: https://nissestyrelsen.dk/en/index.html
+
+18. Unflattening a singleton array to one with (2^63-1)^2 elements
+   Points: 4
+   Comments: 0
+   URL: https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html
+
+19. Integer Factorization Reduces to Finding Nash Equilibrium
+   Points: 81
+   Comments: 12
+   URL: https://hexagonmath.org/2612.06298v1
+
+20. The Tragedy of WebRTC
+   Points: 79
+   Comments: 29
+   URL: https://pion.ly/blog/the-tragedy-of-webrtc/
+
