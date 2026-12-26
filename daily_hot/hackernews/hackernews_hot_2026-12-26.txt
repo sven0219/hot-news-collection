@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-26
+==================================================
+
+1. Freenet 1.0
+   Points: 820
+   Comments: 277
+   URL: https://freenet.org/about/news/freenet-1-0/
+
+2. Ask HN: What fiction books have you been reading in 2026?
+   Points: 221
+   Comments: 409
+   URL: https://news.ycombinator.com/item?id=51053147
+
+3. Evil Attractor States in LLMs
+   Points: 117
+   Comments: 60
+   URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+
+4. Inference Cooperative
+   Points: 308
+   Comments: 111
+   URL: https://docs.inference.coop/
+
+5. 150 Years of the Telephone
+   Points: 64
+   Comments: 18
+   URL: https://spectrum.ieee.org/ieee-150-years-telephone
+
+6. Astronauts conduct Christmas Eve spacewalk to repair ISS
+   Points: 133
+   Comments: 8
+   URL: https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/
+
+7. Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows
+   Points: 136
+   Comments: 69
+   URL: https://github.com/daedlock/hyperbox
+
+8. Thin NbP wires outperform copper in computer chips
+   Points: 14
+   Comments: 10
+   URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/
+
+9. I Built a Ruby Compiler
+   Points: 111
+   Comments: 63
+   URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/
+
+10. The Grug Brained Developer (2022)
+   Points: 595
+   Comments: 194
+   URL: https://grugbrain.dev/
+
+11. World's largest telescope dome perform its first half-turn
+   Points: 95
+   Comments: 36
+   URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912
+
+12. A proposal for a new KDE design system
+   Points: 124
+   Comments: 73
+   URL: https://thelibre.news/a-proposal-for-a-new-kde-styling-system/
+
+13. In-browser STM32 bare metal Arduino-like IDE
+   Points: 7
+   Comments: 0
+   URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/
+
+14. Dolphin Progress Release 2612
+   Points: 74
+   Comments: 15
+   URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/
+
+15. Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index
+   Points: 63
+   Comments: 72
+   URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6
+
+16. The Teletext Museum
+   Points: 57
+   Comments: 14
+   URL: https://teletext.mb21.co.uk/
+
+17. Post-Millennium Problem 1
+   Points: 118
+   Comments: 49
+   URL: https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/
+
+18. Found a backdoor on my NixOS laptop
+   Points: 539
+   Comments: 423
+   URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
+
+19. Challenging projects every programmer should try (2019)
+   Points: 143
+   Comments: 76
+   URL: https://austinhenley.com/blog/challengingprojects.html
+
+20. C-Portify: USB-B to USB-C conversion kit
+   Points: 154
+   Comments: 32
+   URL: https://github.com/1c3d1v3r/C-Portify
+
