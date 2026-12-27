@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-27
+==================================================
+
+1. Frontier AI arrives in laptop-sized open models approximately 11 months later
+   Points: 826
+   Comments: 350
+   URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+
+2. Is buffer overflow detection already clean in Qwen3-32B?
+   Points: 132
+   Comments: 28
+   URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b
+
+3. UK Pirate Radio – Archive of British pirate radio stations
+   Points: 139
+   Comments: 41
+   URL: https://ukpirateradio.co.uk/
+
+4. Tell HN: Everyone is building something and no one is using anything
+   Points: 1395
+   Comments: 1004
+   URL: https://news.ycombinator.com/item?id=51061881
+
+5. Pill designed to remove radioactive metals well tolerated in first human trial
+   Points: 271
+   Comments: 63
+   URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial
+
+6. The Art of the Holzhausen
+   Points: 37
+   Comments: 8
+   URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html
+
+7. Show HN: An ESP32 Car Gauge
+   Points: 5
+   Comments: 0
+   URL: https://github.com/zhengnanli/round-gauge
+
+8. The bitter lesson of biology: Compute doesn’t always win
+   Points: 300
+   Comments: 335
+   URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology
+
+9. Pebble mosaic found at the school where Aristotle taught Alexander the Great
+   Points: 185
+   Comments: 47
+   URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/
+
+10. How BART Works
+   Points: 14
+   Comments: 7
+   URL: https://gaissmai.github.io/bart/
+
+11. Filling arbitrary shapes with non-overlapping procedural floral patterns
+   Points: 15
+   Comments: 0
+   URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/
+
+12. Roughly Here: Finds where you are from network delay alone
+   Points: 239
+   Comments: 102
+   URL: https://roughlyhere.com/
+
+13. We Built the Saturn V
+   Points: 132
+   Comments: 46
+   URL: https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/
+
+14. Rethinking the Linux desktop as a terminal multiplexer
+   Points: 37
+   Comments: 14
+   URL: https://ratspace.io/
+
+15. Proxmox VE flaw lets container console users run commands as root on the host
+   Points: 153
+   Comments: 74
+   URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
+
+16. Project Skymetal: Incrementally Porting Bazel from Java to Rust
+   Points: 150
+   Comments: 25
+   URL: https://github.com/bazelbuild/bazel/issues/32824
+
+17. Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)
+   Points: 3
+   Comments: 0
+   URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer
+
+18. Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base
+   Points: 3
+   Comments: 0
+   URL: https://github.com/Pinchloaf/compute-on-demand-mainnet
+
+19. Chia Amisola: There Are No Gardens on the Internet
+   Points: 8
+   Comments: 0
+   URL: https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet
+
+20. Ask HN: How Would AI Smell?
+   Points: 5
+   Comments: 9
+   URL: https://news.ycombinator.com/item?id=51069669
+
