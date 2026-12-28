@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-28
+==================================================
+
+1. M4 Max on Linux: up to 2.8× the battery life
+   Points: 218
+   Comments: 93
+   URL: https://axxzywastaken.github.io/aurora-feed/
+
+2. Pulling up the ladder, locking down the future
+   Points: 1171
+   Comments: 535
+   URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+
+3. Ansible Galaxy down over 24 hours, no ETA for recovery
+   Points: 82
+   Comments: 24
+   URL: https://status.ansible.community
+
+4. JSON Huang: an algorithm for parsing JSON on GPUs
+   Points: 495
+   Comments: 92
+   URL: http://chunkofcoal.com/posts/gpu-json/
+
+5. AI in 2050: Three obsessions and a utopia
+   Points: 51
+   Comments: 20
+   URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/
+
+6. Anthropic engineer confirms putting a trojan in Claude Desktop
+   Points: 209
+   Comments: 73
+   URL: https://twitter.com/addyosmani/status/2137276318526148657
+
+7. Running neural nets in Super Mario Bros. via arbitrary code execution
+   Points: 39
+   Comments: 13
+   URL: https://echo.ls/smb1-ace/
+
+8. New Collision Attacks on SHA-512
+   Points: 565
+   Comments: 175
+   URL: https://eprint.iacr.org/2026/3595
+
+9. Why people don't use RSS readers
+   Points: 28
+   Comments: 17
+   URL: https://dynomight.net/feed-readers/
+
+10. Everything I know about arithmetic tensor geometry
+   Points: 141
+   Comments: 38
+   URL: http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html
+
+11. Ove-the-Air Computation Uses Interference to Crunch Data
+   Points: 12
+   Comments: 0
+   URL: https://spectrum.ieee.org/wireless-network-over-air-computation
+
+12. Tinyapps.org: catalog of <1.44MB software for Windows and Mac
+   Points: 347
+   Comments: 72
+   URL: https://tinyapps.org/
+
+13. Model_Citizens: 40th Chaos Communication Congress
+   Points: 234
+   Comments: 110
+   URL: https://events.ccc.de/congress/2026/infos/startpage.html
+
+14. Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
+   Points: 371
+   Comments: 297
+   URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+
+15. Researchers use RH lean formalization to leap frog Qwens's math abilities
+   Points: 17
+   Comments: 7
+   URL: https://arxiv.org/abs/2612.32252
+
+16. Open Source Is Broken
+   Points: 40
+   Comments: 39
+   URL: https://kerrick.blog/articles/2026/open-source-is-broken/
+
+17. Asahi Linux Progress Linux 7.4
+   Points: 474
+   Comments: 191
+   URL: https://asahilinux.org/2026/12/progress-report-7-4/
+
+18. New stool test detects 90% of colorectal cancer cases
+   Points: 320
+   Comments: 125
+   URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm
+
+19. I want my MTV Rewind
+   Points: 25
+   Comments: 12
+   URL: https://wantmymtv.org/
+
+20. The Art and Architecture of the Temporary Barricade (2016)
+   Points: 3
+   Comments: 0
+   URL: https://placesjournal.org/article/architecture-of-barricades/
+
