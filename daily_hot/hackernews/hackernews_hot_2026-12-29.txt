@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-29
+==================================================
+
+1. Not One Case: How Every Single "Rogue AI" Incident Was Prompted to Go Rogue
+   Points: 45
+   Comments: 17
+   URL: https://emeraldbook.org/news/dec-2526-2/
+
+2. Removing a fraud prevention test from Claude
+   Points: 221
+   Comments: 166
+   URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+
+3. Humane
+   Points: 117
+   Comments: 42
+   URL: https://www.yanirnulman.com/humane
+
+4. A rare look inside the shuttered San Francisco Centre mall
+   Points: 46
+   Comments: 36
+   URL: https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/
+
+5. Claymation with Three.js
+   Points: 732
+   Comments: 126
+   URL: https://github.com/fournarin/claymation
+
+6. What will enter the public domain in 2027?
+   Points: 376
+   Comments: 116
+   URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+
+7. The Mind of a DeepSeek Engineer
+   Points: 405
+   Comments: 213
+   URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+
+8. Major breach of Ansible's official registry
+   Points: 506
+   Comments: 131
+   URL: https://lava.security/blog/ansible-galaxy-compromise
+
+9. NetBSD: The operating system that refuses to retire
+   Points: 17
+   Comments: 0
+   URL: https://yespress.io/netbsd
+
+10. The recovery of the Morris Worm's original source code, after 38 years
+   Points: 163
+   Comments: 28
+   URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
+
+11. Time to DeClaude
+   Points: 1456
+   Comments: 324
+   URL: https://de-claude.net/
+
+12. Check if Claude Desktop's hidden device check ran on your computer
+   Points: 819
+   Comments: 292
+   URL: https://github.com/LayoutXML/Umber-Finch-check
+
+13. Linux man-pages are no longer maintained due to lack of funding
+   Points: 701
+   Comments: 340
+   URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
+
+14. Lockfree Programming: A Mental Model
+   Points: 99
+   Comments: 18
+   URL: https://xorvoid.com/lockfree_programming_a_mental_model.html
+
+15. OpenRouter for Uncensored Models
+   Points: 66
+   Comments: 43
+   URL: https://openuncensored.com
+
+16. DOS64SMP – x86-64 DOS Extender
+   Points: 39
+   Comments: 1
+   URL: https://github.com/TheWhiteAmbit/dos64smp
+
+17. Mosquito biting preferences at a large music festival
+   Points: 150
+   Comments: 85
+   URL: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875
+
+18. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
+   Points: 15
+   Comments: 3
+   URL: https://facebookresearch.github.io/DeFormer/
+
+19. Swipterm: Boot unmodified ARM64 Linux kernels on iOS
+   Points: 10
+   Comments: 0
+   URL: https://github.com/swipt-automation/Swipterm
+
+20. Gratitude in the Time of Private Equity
+   Points: 8
+   Comments: 0
+   URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
+
