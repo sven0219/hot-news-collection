@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2026-12-31
+==================================================
+
+1. NIST – Cryptographic Algorithm Transitions
+   Points: 402
+   Comments: 239
+   URL: https://csrc.nist.gov/projects/crypto-transitions
+
+2. Ladybird is now available for Windows
+   Points: 1000
+   Comments: 472
+   URL: https://ladybird.org/posts/windows-alpha/
+
+3. How LLMs work, an intuitive and visual guide
+   Points: 836
+   Comments: 180
+   URL: https://www.jonathanlhuang.com/llms/
+
+4. Vegetables are now half as nutritious than 60 years ago
+   Points: 237
+   Comments: 103
+   URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html
+
+5. Computer, Please
+   Points: 59
+   Comments: 29
+   URL: https://computerplease.dev/
+
+6. Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+   Points: 201
+   Comments: 50
+   URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/
+
+7. BBB(3, 3) > 10 ↑↑↑ 3
+   Points: 129
+   Comments: 41
+   URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html
+
+8. Down the USB-C rabbit hole
+   Points: 354
+   Comments: 219
+   URL: https://chuck.is/usb-c/
+
+9. Shrooms.md – recreational drugs for your agent
+   Points: 447
+   Comments: 143
+   URL: https://github.com/xraymemory/shrooms.md
+
+10. Why I love Julia
+   Points: 88
+   Comments: 31
+   URL: https://blog.ofdisorder.de/blogs/006.html
+
+11. What's Under VLC's Santa Hat?
+   Points: 30
+   Comments: 16
+   URL: https://priyavr.at/blog/vlc-santa-hat/
+
+12. Running Windows NT on a PlayStation 2
+   Points: 58
+   Comments: 38
+   URL: https://rgsilva.com/blog/ps2-nt/
+
+13. Card skimmer hiding inside an icon as an invisible 1px image
+   Points: 65
+   Comments: 23
+   URL: https://twitter.com/Scott_Helme/status/2138230239595503641
+
+14. RSS is the modern web at a more sensible pace
+   Points: 356
+   Comments: 136
+   URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+
+15. How to install Anubis on SteamOS
+   Points: 73
+   Comments: 32
+   URL: https://xeiaso.net/blog/2026/anubis-steam-deck/
+
+16. Terminal Graphics Kit
+   Points: 132
+   Comments: 67
+   URL: https://www.tgk.dev/
+
+17. We liberated WiFi-based distance measurement on the ESP32-C3 [video]
+   Points: 65
+   Comments: 8
+   URL: https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3
+
+18. The stubborn genius of Theodore Major
+   Points: 82
+   Comments: 13
+   URL: https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master
+
+19. A lightweight and fast UDP to TCP obfuscator in Rust
+   Points: 7
+   Comments: 1
+   URL: https://github.com/dndx/phantun
+
+20. ARMing Java: digging into an obscure hardware JVM
+   Points: 177
+   Comments: 57
+   URL: https://fractalfir.github.io/generated_html/jazelle.html
+
