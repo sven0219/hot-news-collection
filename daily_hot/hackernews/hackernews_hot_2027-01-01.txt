@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2027-01-01
+==================================================
+
+1. River-1-Base: 2.66T-parameter open-weight model
+   Points: 682
+   Comments: 171
+   URL: https://river.ai/river-1-base
+
+2. Claude Sift Beacon Evidence
+   Points: 744
+   Comments: 583
+   URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence
+
+3. Open Problems in History
+   Points: 114
+   Comments: 37
+   URL: https://historyproblems.com/about
+
+4. Tell HN: Opus 5.5 is aggressively checking licenses
+   Points: 387
+   Comments: 293
+   URL: https://news.ycombinator.com/item?id=51139671
+
+5. The $25B Eigenvector (2006) [pdf]
+   Points: 68
+   Comments: 27
+   URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf
+
+6. Optimus Gen 3 plays soccer [video]
+   Points: 29
+   Comments: 8
+   URL: https://www.youtube.com/watch?v=QdqXwaX1sqg
+
+7. Keeping SSH keys off my laptop
+   Points: 27
+   Comments: 3
+   URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/
+
+8. The Rest Is Noise
+   Points: 13
+   Comments: 1
+   URL: https://blog.coredump.cx/p/the-rest-is-noise
+
+9. The Art of Spying
+   Points: 9
+   Comments: 0
+   URL: https://engelsbergideas.com/essays/the-art-of-spying/
+
+10. The Joy of Kintsugi
+   Points: 3
+   Comments: 0
+   URL: https://www.autodidacts.io/the-joy-of-kintsugi/
+
+11. We made a singular update to our math repo
+   Points: 11
+   Comments: 0
+   URL: https://twitter.com/danintheory/status/2138766014485864878
+
+12. What do people do all day?
+   Points: 281
+   Comments: 231
+   URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/
+
+13. Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]
+   Points: 34
+   Comments: 10
+   URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf
+
+14. Grok 5
+   Points: 807
+   Comments: 589
+   URL: https://spacexsi.com/news/grok-5
+
+15. Fil-C Forks
+   Points: 116
+   Comments: 4
+   URL: https://fil-c.org/forks
+
+16. BeanDeck: A Z80 Cyberdeck
+   Points: 15
+   Comments: 1
+   URL: https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/
+
+17. Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated
+   Points: 10
+   Comments: 3
+   URL: https://www.adashape.com
+
+18. FreeBSD Is Ready for 2038
+   Points: 13
+   Comments: 2
+   URL: https://vivianvoss.net/blog/freebsd-2038
+
+19. Bliss lies on the other side of boredom
+   Points: 9
+   Comments: 0
+   URL: https://www.henrikkarlsson.xyz/p/boredom
+
+20. Honest errors or fraud? AI audits of scientific papers raise host of questions
+   Points: 154
+   Comments: 116
+   URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+
