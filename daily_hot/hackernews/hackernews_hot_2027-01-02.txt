@@ -1,0 +1,103 @@
+Hacker News Top 20 Stories - 2027-01-02
+==================================================
+
+1. Stewart Brand has died
+   Points: 66
+   Comments: 9
+   URL: https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html
+
+2. Ask HN: What tools are you using to avoid AI lock in?
+   Points: 378
+   Comments: 333
+   URL: https://news.ycombinator.com/item?id=51147014
+
+3. 2026 in LLMs: The year of tools in a loop
+   Points: 83
+   Comments: 28
+   URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+
+4. TRELLIS.3
+   Points: 724
+   Comments: 240
+   URL: https://microsoft.github.io/TRELLIS.3/
+
+5. Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
+   Points: 189
+   Comments: 99
+   URL: https://ooopsie.dev/
+
+6. Vim flaw allows Linux, macOS command execution when opening files
+   Points: 154
+   Comments: 40
+   URL: https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
+
+7. The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader
+   Points: 176
+   Comments: 58
+   URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/
+
+8. 174 new Polymarket accounts bet 18.6x normal before the Iran strike
+   Points: 145
+   Comments: 64
+   URL: https://www.petervijeh.com/projects/iran-strike
+
+9. localhost has automatic subdomains
+   Points: 922
+   Comments: 203
+   URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+
+10. What if the bottleneck is software demand, not supply?
+   Points: 510
+   Comments: 473
+   URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
+
+11. Detecting speech without AI in just 18 KiB of C
+   Points: 168
+   Comments: 31
+   URL: https://arxiv.org/abs/2612.49265
+
+12. OpenAudible has been discontinued
+   Points: 53
+   Comments: 26
+   URL: https://openaudible.org/
+
+13. Turn your Mermaid architecture into claymotion
+   Points: 40
+   Comments: 6
+   URL: https://suvirbhargav.github.io/claymaid/
+
+14. Is there anything left in the dream of cold fusion?
+   Points: 76
+   Comments: 124
+   URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/
+
+15. Ask HN: What hidden gems did you ship in 2026?
+   Points: 113
+   Comments: 266
+   URL: https://news.ycombinator.com/item?id=51144935
+
+16. The frustrations of Show HN in the AI age
+   Points: 322
+   Comments: 195
+   URL: https://timjansen.id/p/feed/post/21
+
+17. Ask HN: What career will you switch to when AI replaces developers?
+   Points: 449
+   Comments: 937
+   URL: https://news.ycombinator.com/item?id=51146328
+
+18. Tell HN: Travis CI shutting down by July 2027
+   Points: 354
+   Comments: 93
+   URL: https://news.ycombinator.com/item?id=51150413
+
+19. Newer Claude seems more willing to implement user tracking
+   Points: 277
+   Comments: 98
+   URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+
+20. Helios (YC F26) Is Hiring a Founding Engineer in Boston
+   Points: 1
+   Comments: 0
+   URL: https://www.heliosinc.ai/engineer
+
